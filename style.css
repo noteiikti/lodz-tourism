@@ -1,0 +1,211 @@
+/* --- Zmienne i Reset --- */
+:root {
+    --primary-color: #C0392B;
+    --secondary-color: #2C3E50;
+    --bg-color: #ECF0F1;
+    --text-color: #333;
+    --white: #fff;
+    --font-heading: 'Oswald', sans-serif;
+    --font-body: 'Roboto', sans-serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: var(--font-body);
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--bg-color);
+}
+
+/* --- Typografia --- */
+h1, h2, h3, h4 { font-family: var(--font-heading); text-transform: uppercase; }
+a { text-decoration: none; color: inherit; transition: 0.3s; }
+ul { list-style: none; }
+
+.container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+.section { padding: 80px 0; }
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: var(--secondary-color);
+    border-bottom: 3px solid var(--primary-color);
+    display: inline-block;
+    padding-bottom: 10px;
+    position: relative; 
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* --- Nawigacja --- */
+.navbar {
+    background: var(--white);
+    height: 70px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+}
+.logo { font-size: 1.5rem; font-weight: 700; color: var(--secondary-color); }
+.logo span { color: var(--primary-color); }
+
+.nav-links { display: flex; gap: 30px; }
+.nav-links a:hover { color: var(--primary-color); }
+
+/* --- Sekcja Hero --- */
+.hero {
+    height: 80vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('img/hero-lodz.jpg') center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--white);
+}
+
+.hero h1 { font-size: 3.5rem; letter-spacing: 2px; margin-bottom: 20px; }
+
+.hero-lodz {
+    border-radius: 7px;
+    border-width: 3xp; 
+    border-style:solid;
+    border-color: var(--white);
+    display:inline; 
+}
+
+.btn-main {
+    padding: 12px 30px;
+    background: var(--primary-color);
+    color: var(--white);
+    font-weight: bold;
+    border-radius: 4px;
+}
+.btn-main:hover { background: #a93226; }
+
+/* --- Informacja ogólna --- */
+.split-content {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+.text-box, .media-box { flex: 1; }
+
+.video-placeholder {
+    width: 100%;
+    height: 300px;
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+}
+.feature-list li { margin: 10px 0; border-left: 4px solid var(--primary-color); padding-left: 10px; }
+
+/* --- Mapa Administracyjna --- */
+.bg-dark { background: var(--secondary-color); }
+.text-light { color: var(--white); }
+.map-container img { width: 100%; height: auto; border-radius: 8px; margin-top: 20px; }
+
+/* --- Trasy i Karty --- */
+.cards-wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+.card {
+    background: var(--white);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+.card:hover { transform: translateY(-5px); }
+.card-img { height: 200px; background-size: cover; background-position: center; background-color: #ddd; }
+.card-content { padding: 20px; }
+.card-content h3 { margin-bottom: 10px; color: var(--primary-color); }
+.btn-text { color: var(--primary-color); font-weight: 700; font-size: 0.9rem; }
+
+.interactive-map { margin-top: 50px; text-align: center; }
+.iframe-placeholder { width: 100%; height: 400px; background: #ddd; margin-top: 20px; display: flex; align-items: center; justify-content: center;}
+
+/* Responsywna mapa Google */
+.map-responsive {
+    margin-top: 10px;
+    overflow: hidden;
+    padding-bottom: 56.25%;
+    position: relative;
+    height: 0;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.map-responsive iframe {
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    border: 0;
+}
+
+/* --- Galeria --- */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+.gallery-grid img { width: 100%; height: 100%; object-fit: cover; border-radius: 4px; transition: opacity 0.3s; }
+.gallery-grid img:hover { opacity: 0.8; }
+
+/* --- Stopka --- */
+.footer { background: #222; color: #aaa; padding: 40px 0; }
+.footer-columns { display: flex; justify-content: space-between; margin-bottom: 20px; }
+.copyright { text-align: center; font-size: 0.8rem; border-top: 1px solid #333; padding-top: 20px; }
+
+/* --- RWD i Menu Mobilne --- */
+.menu { display: none; cursor: pointer; }
+.menu div { width: 25px; height: 3px; background-color: var(--secondary-color); margin: 5px; transition: 0.3s; }
+
+@media (max-width: 768px) {
+    .nav-links {
+        position: absolute;
+        right: 0px;
+        top: 70px;
+        background: var(--white);
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-20px);
+        transition: all 0.3s ease-in-out;
+        
+        padding: 20px 0;
+        box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    }
+
+    .nav-links.nav-active {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+    
+    .menu { display: block; }
+    
+    .toggle .line1 { transform: rotate(-45deg) translate(-5px, 6px); }
+    .toggle .line2 { opacity: 0; }
+    .toggle .line3 { transform: rotate(45deg) translate(-5px, -6px); }
+
+    .hero h1 { font-size: 2.2rem; }
+    .split-content { flex-direction: column; }
+    .gallery-grid { grid-template-columns: 1fr; }
+    .footer-columns { flex-direction: column; gap: 20px; text-align: center; }
+}

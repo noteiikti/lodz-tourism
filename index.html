@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Odkryj Łódź - Miasto Kontrastów</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">ŁÓDŹ<span>KULTURA</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">O Mieście</a></li>
+                <li><a href="#map">Lokalizacja</a></li>
+                <li><a href="#routes">Trasy</a></li>
+                <li><a href="#gallery">Galeria</a></li>
+            </ul>
+            <div class="menu">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1><div class = "hero-lodz">&nbsp;Łódź </div>&nbsp;Miasto Fabryk i Filmów</h1>
+            <a href="#routes" class="btn-main">Rozpocznij Zwiedzanie</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="section container">
+            <h2 class="section-title">Dlaczego Łódź?</h2>
+            <div class="split-content">
+                <div class="text-box">
+                    <p>Łódź to unikalne miejsce na mapie Europy. Dawna stolica przemysłu włókienniczego dziś zachwyca rewitalizowanymi fabrykami, które tętnią życiem kulturalnym. To tutaj znajduje się słynna Szkoła Filmowa oraz najdłuższy deptak handlowy w Polsce.</p>
+                    <ul class="feature-list">
+                        <li>Architektura industrialna</li>
+                        <li>Stolica polskiego filmu</li>
+                        <li>Ponad 150 murali wielkoformatowych</li>
+                    </ul>
+                </div>
+                <div class="media-box">
+                    <iframe width="100%" height="315" src="https://www.youtube.com/embed/WOtH94npskA?si=I-B1noiLC-YBRhJC" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+            </div>
+        </section>
+
+        <section id="map" class="section bg-dark">
+            <div class="container">
+                <h2 class="section-title text-light">Lokalizacja</h2>
+                <p class="text-center text-light">Łódź znajduje się w samym sercu Polski, na skrzyżowaniu głównych autostrad.</p>
+                <div class="map-container">
+                    <img src="img/mapa-lodz.jpg" alt="Lokalizacja województwa łódzkiego na terutorium Polski" class="map-img">
+                </div>
+            </div>
+        </section>
+
+        <section id="routes" class="section container">
+            <h2 class="section-title">Polecane Szlaki</h2>
+            <div class="cards-wrapper">
+                
+                <article class="card">
+                    <div class="card-img" style="background-image: url('img/piotrkowska.jpg');"></div>
+                    <div class="card-content">
+                        <h3>Ulica Piotrkowska</h3>
+                        <p>Spacer reprezentacyjną ulicą Łodzi. Zobacz Aleję Gwiazd i podwórka artystyczne.</p>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-img" style="background-image: url('img/manufaktura-imp-poznanskiego.webp');"></div>
+                    <div class="card-content">
+                        <h3>Imperium Poznańskiego</h3>
+                        <p>Zwiedzanie Manufaktury i Pałacu Izraela Poznańskiego - "polskiego Luwru".</p>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-img" style="background-image: url('img/mural.jpg');"></div>
+                    <div class="card-content">
+                        <h3>Szlak Murali</h3>
+                        <p>Odkryj ponad 150 wielkoformatowych dzieł spacerując ulicami miasta.</p>
+                    </div>
+                </article>
+
+            </div>
+            
+            <div class="interactive-map">
+                 <h3>Mapa Atrakcji</h3>
+                 <div class="map-responsive">
+                    <iframe src="https://www.google.com/maps/d/u/0/embed?mid=14275O34YxPJMjT3MTNEru45PYiDKnRY&ehbc=2E312F" width="640" height="480"></iframe>
+                </div>
+            </div>    
+        </section>
+
+        <section id="gallery" class="section container">
+            <h2 class="section-title">Galeria</h2>
+            <div class="gallery-grid">
+                <img src="img/lodz1.jpg" alt="EC1 Łódź">
+                <img src="img/lodz2.jpg" alt="Księży Młyn">
+                <img src="img/lodz3.jpg" alt="Dworzec Fabryczny">
+                <img src="img/lodz4.jpg" alt="Pasaż Róży">
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="copyright">
+                © 2026 ŁódźKultura - Projekt Turystyczny. Wykonanie: Valentyn Baban.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const menu = document.querySelector('.menu');
+        const nav = document.querySelector('.nav-links');
+        
+        menu.addEventListener('click', () => {
+            nav.classList.toggle('nav-active');
+            menu.classList.toggle('toggle');
+        });
+    </script>
+</body>
+</html>
